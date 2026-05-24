@@ -30,8 +30,8 @@ Because the browser does the heavy lifting, the tool ships no WASM, no decoder l
 The tool is plain HTML/CSS/JS — no build step, no `npm install`.
 
 ```bash
-git clone https://github.com/shlokuprit/sticker-converter.git
-cd sticker-converter
+git clone https://github.com/shlokuprit/webp-unpacker.git
+cd webp-unpacker
 python -m http.server 8000
 ```
 
