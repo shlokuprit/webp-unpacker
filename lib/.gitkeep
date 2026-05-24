@@ -1,0 +1,4 @@
+# Vendored libraries go here:
+#   - jszip.min.js
+#   - libwebp.js (+ .wasm)
+#   - gif.js (+ gif.worker.js)
